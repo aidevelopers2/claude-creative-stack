@@ -198,7 +198,7 @@ Top-level folders may be **separate git repos** (their own `.git`). **Not** subm
 - [freshtechbro/claudedesignskills](https://github.com/freshtechbro/claudedesignskills) — design / 3D / motion marketplace.
 - [HermeticOrmus/claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development) — game workflows.
 - Lists: [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) · [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills).
-- Registries: [buildwithclaude.com](https://buildwithclaude.com) · [claudemarketplaces.com](https://claudemarketplaces.com) · [claudepluginhub.com](https://www.claudepluginhub.com).
+- Registries: [buildwithclaude.com](https://buildwithclaude.com) · [claudemarketplaces.com](https://claudemarketplaces.com) · [claudepluginhub.com](https://www.claudepluginhub.com) · [remoteopenclaw.com](https://www.remoteopenclaw.com).
 
 <details>
 <summary><strong>Optional — Claude Code marketplace bulk install</strong></summary>
